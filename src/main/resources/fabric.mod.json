@@ -1,0 +1,32 @@
+{
+	"schemaVersion": 1,
+	"id": "zoomout",
+	"version": "${version}",
+	"name": "Zoom-Pose",
+	"description": "Adds a pose when looking far with Zoomify mod.",
+	"authors": [
+		"NightEpiphany"
+	],
+	"license": "MIT",
+	"icon": "assets/zoomout/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.moigferdsrte.zoomout.Zoomout"
+		],
+		"client": [
+			"com.moigferdsrte.zoomout.ZoomoutClient"
+		]
+	},
+	"mixins": [
+		"zoomout.mixins.json"
+	],
+	"accessWidener": "zoomout.accessWidener",
+	"depends": {
+		"fabricloader": ">=0.18",
+		"minecraft": "~26.1.2",
+		"java": ">=25",
+		"fabric-api": "*",
+		"zoomify": ">=2.16.0"
+	}
+}
